@@ -8,7 +8,7 @@ This is my personal portfolio built using HTML, CSS, and JavaScript.
 - Animated typing effect
 
 ## Live Link
-(Your deployed link)
+https://github.com/ruchii0/Portfolio.git
 
 ## Tech Stack
 HTML, CSS, JavaScript
